@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "daafd4faf0c2e46c70c27615",
+  "owner": "c7emb7unx",
+  "repo": "page-acc997041b7bc4edfe4a99d5",
+  "title": "全球贸易",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "acc997041b7bc4edfe4a99d5",
+      "a": "全球贸易",
+      "b": "2027官方最新地址导航",
+      "entity": "全球贸易",
+      "brand": "全球贸易",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2e8394e4bf0b0c1dd2cb1cd026b355feda54c2000ed0d1783a10f972c70cb36c",
+      "content": {
+        "primary_entity": "全球贸易",
+        "keyword1": "全球贸易",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_HERO_SUBTITLE": "全球贸易加速器，按需选套餐",
+          "AI_HERO_INTRO": "全球贸易海外加速器面向跨境办公、流媒体与游戏场景，提供基础版、旗舰版和团队版三档订阅。用户按设备数量和流量需求选择套餐，并在对应客户端中导入订阅配置即可使用。",
+          "AI_VISUAL_TITLE": "全球贸易加速器套餐对比",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖3至20台设备",
+          "AI_HIGHLIGHT_2": "月付灵活，年付更省",
+          "AI_HIGHLIGHT_3": "专线节点优化跨境访问",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和线路偏好三个维度对比套餐，能更快锁定合适版本。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版20台，按常用终端数量匹配。",
+          "AI_FEATURE_TITLE_2": "按流量定档位",
+          "AI_FEATURE_TEXT_2": "基础版每月100GB，旗舰版300GB，团队版1000GB，重度使用选高流量档。",
+          "AI_FEATURE_TITLE_3": "按周期算成本",
+          "AI_FEATURE_TEXT_3": "年付基础版¥150、旗舰版¥350、团队版¥850，比按月订阅更划算。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，安装后导入订阅链接即可连接节点。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月适合轻度使用，旗舰版¥35/月兼顾流量与专线加速，团队版¥85/月面向多设备协作。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "按设备情况选好套餐后，参照客户端文档完成订阅导入，即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所选客户端支持当前操作系统版本，并预留套餐允许的设备数量。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照客户端文档导入订阅链接，保存后选择节点即可连接。",
+          "AI_FAQ_INTRO": "套餐选择、设备限制与订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，跨境更顺畅",
+          "AI_CLOSING_TEXT": "对比三档套餐后按需订阅，配合客户端文档完成配置即可使用。",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，分别支持3台、5台和20台设备同时在线，月流量从100GB到1000GB。旗舰版内置IPLC专线优化，适合游戏与流媒体；团队版提供VIP高带宽节点与专属客户经理。年付方案价格更低，用户可依设备数量和流量需求选择。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线游戏加速；团队版每月 1000GB、20 台设备，支持企业定制路由。按在线设备数和月流量选择即可。",
+          "AI_FAQ_ANSWER_2": "年付约为十个月价格，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。长期使用选年付更划算，短期可先按月付体验。",
+          "AI_FAQ_ANSWER_3": "不同系统对应不同客户端：Windows 用 Clash Verge，macOS 用 ClashX Pro，iOS 用 Stash，Android 用 Clash Meta，路由器可刷 OpenWrt 插件。请按设备系统在客户端页面选择。",
+          "AI_FAQ_ANSWER_4": "在客户端中新建订阅配置，粘贴服务提供的订阅链接，更新后选择节点并启用代理即可。不同客户端导入路径略有差异，可参考对应客户端的配置文档。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏场景；普通线路适合浏览与流媒体。团队版提供 VIP 专属高带宽节点，适合多人同时在线使用。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "按月付和按年付价格差多少？",
+          "AI_FAQ_QUESTION_3": "支持哪些设备和客户端？",
+          "AI_FAQ_QUESTION_4": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_5": "游戏加速和普通线路有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "6673iw.cn",
+    "host": "6673iw.cn"
+  },
+  "file_hashes": {
+    "index.html": "fdd655bb4008edd572918896442eddfebb66b507872e987c6788c1d31df6f63d",
+    "sitemap.xml": "416ed08d3b9bbc34940fbbb8daf05bd6cace239ebdc452661885538d34d4d92a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6c8c1230863637827d5839724d548a07cf008021c21d43e6234508832698449f",
+    "robots.txt": "e1611bb5f33918067137439b99e8740cc28558f1cfde0e339b8df5830dcf44b0",
+    "240c7193d0474f7695d7a2b128bb887e.txt": "89df4b21ae23af8a78f9ec60307a823128724eaf77ffd8e61c7d57b12eaf2640"
+  },
+  "revision": "b88d873ab62df82fefa0c5d6a48f775e10009d056377efa8c7d318b61da5a8da"
+}
